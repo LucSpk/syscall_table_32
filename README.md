@@ -5,12 +5,8 @@ Linux System Call Table arm (32-bit/EABI)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | arm | r7  | r0  | r0  | r1  | r2  | r3  | r4  | r5  |
 
-Chromium OS Docs - Linux System Call Table
-
 
 ### arm (32-bit/EABI)
-
-Compiled from [Linux 4.14.0 headers](https://chromium.googlesource.com/chromiumos/overlays/chromiumos-overlay/+/HEAD/sys-kernel/linux-headers/).
 
 | NR  | syscall name | references | %r7 | arg0 (%r0) | arg1 (%r1) | arg2 (%r2) | arg3 (%r3) | arg4 (%r4) | arg5 (%r5) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
