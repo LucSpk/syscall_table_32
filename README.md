@@ -1,4 +1,4 @@
-Linux System Call Table 
+Linux System Call Table arm (32-bit/EABI)
 ===============================
 
 | arch | syscall NR | return | arg0 | arg1 | arg2 | arg3 | arg4 | arg5 |
@@ -8,8 +8,7 @@ Linux System Call Table
 Chromium OS Docs - Linux System Call Table
 
 
-
-### [](#arm-32_bit_EABI)[](#arm-32_bit_eabi)arm (32-bit/EABI)
+### arm (32-bit/EABI)
 
 Compiled from [Linux 4.14.0 headers](https://chromium.googlesource.com/chromiumos/overlays/chromiumos-overlay/+/HEAD/sys-kernel/linux-headers/).
 
